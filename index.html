@@ -1,251 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="media.css" />
-    <link
-      rel="shortcut icon"
-      href="favicon_io (2)/favicon-32x32light.png"
-      type="image/x-icon"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="media.css" />
+  <link rel="shortcut icon" href="favicon_io (2)/favicon-32x32light.png" type="image/x-icon" />
 
-    <script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
-    ></script>
-    <script type="text/javascript">
-      (function () {
-        emailjs.init({
-          publicKey: "cINt4FIzrbRqhR1Rf",
-        });
-      })();
-    </script>
-    <script type="module" src="script.js"></script>
-    <title>Welcome to my Portfolio</title>
-  </head>
-  <body>
-    <header class="header">
-      <a href="#" class="logo"><span>Lise Ervik</span></a>
-      <ul class="nav-links">
-        <li>
-          <a href="#projects">My projects</a>
-        </li>
-        <li>
-          <a href="#skills">My skills</a>
-        </li>
-        <li>
-          <a href="#contact">Contact</a>
-        </li>
-      </ul>
-      <img src="favicon_io (2)/favicon-16x16light.png" id="menu-icon" alt="" />
-      <button class="visitBtn github-icon">Visit Github</button>
-    </header>
-    <section class="intro" id="about">
-      <div class="about-container">
-        <div class="container">
-          <img src="img/portfolioImg.jpg" alt="" />
-          <div class="overlay">
-            <div class="overlay-text">
-              But I am also a nurse working with dementia patients looking to
-              reshape the way we use technology in healthcare.
-            </div>
-          </div>
-        </div>
-        <div class="info-box">
-          <div class="text">
-            <h3>Hello I`m</h3>
-            <h1>Lise</h1>
-            <p>and I am currently studying front-end developer at Noroff.</p>
-          </div>
-          <div class="about-text">
-            As a nurse I worked in complex and time-sensitive siuations where
-            digital solutions are often needed to support good patient care.
-            <br />
-            I am passionate about creating user-friendly and accessible digital
-            experiences that can make a positive impact on people's lives.
-            <br />
-            My goal is to combine my healthcare background with my front-end
-            development skills to create innovative solutions that improve the
-            quality of life for individuals in need.
-          </div>
-          <div class="btn-group">
-            <div class="btn">
-              <a href="./downloads/Lise Ervik Cover letter.pdf" download
-                >Download Cover Letter</a
-              >
-            </div>
-            <div class="btn">
-              <a href="./downloads/Lise Ervik resume.pdf" download
-                >Download CV</a
-              >
-            </div>
-          </div>
-          <div class="socials">
-            <i class="fa-brands fa-github github-icon"></i>
-            <i class="fa-brands fa-linkedin linkedin-icon"></i>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript">
+    (function () {
+      emailjs.init({
+        publicKey: "cINt4FIzrbRqhR1Rf",
+      });
+    })();
+  </script>
+  <script type="module" src="script.js"></script>
+  <title>Welcome to my Portfolio</title>
+</head>
+
+<body>
+  <header class="header">
+    <a href="#" class="logo"><span>Lise Ervik</span></a>
+    <ul class="nav-links">
+      <li>
+        <a href="#projects">My projects</a>
+      </li>
+      <li>
+        <a href="#skills">My skills</a>
+      </li>
+      <li>
+        <a href="#contact">Contact</a>
+      </li>
+    </ul>
+    <img src="favicon_io (2)/favicon-16x16light.png" id="menu-icon" alt="Open menu" />
+    <button class="btn github-icon">Visit Github</button>
+  </header>
+  <section class="intro" id="about">
+    <div class="about-container">
+      <div class="container">
+        <img src="img/portfolioImg.jpg" alt="" />
+        <div class="overlay">
+          <div class="overlay-text">
+            But I am also a nurse working with dementia patients looking to
+            reshape the way we use technology in healthcare.
           </div>
         </div>
       </div>
-    </section>
-    <section id="projects" class="projects">
-      <h2 class="section-title">Projects</h2>
-      <div class="projects-grid">
-        <div class="project-card">
-          <img
-            src="./img/HTMLCSSproject.png"
-            alt="HTML and CSS project screenshot"
-          />
-          <h3>RainyDays</h3>
-          <p>
-            This project is a website for a fictional company called RainyDays.
-            The website is built using HTML and CSS.
-          </p>
-          <div class="btn-group">
-            <div class="btn rainyDaysLive">Live Demo</div>
-            <div class="btn rainyDaysRepo">Github Repo</div>
+      <div class="info-box">
+        <div class="text">
+          <h3>Hello I`m</h3>
+          <h1>Lise</h1>
+          <p>and I am currently studying front-end developer at Noroff.</p>
+        </div>
+        <div class="about-text">
+          As a nurse I worked in complex and time-sensitive siuations where
+          digital solutions are often needed to support good patient care.
+          <br />
+          I am passionate about creating user-friendly and accessible digital
+          experiences that can make a positive impact on people's lives.
+          <br />
+          My goal is to combine my healthcare background with my front-end
+          development skills to create innovative solutions that improve the
+          quality of life for individuals in need.
+        </div>
+        <div class="btn-group">
+          <div class="btn">
+            <a href="./downloads/Lise Ervik Cover letter.pdf" download>Download Cover Letter</a>
+          </div>
+          <div class="btn">
+            <a href="./downloads/Lise Ervik resume.pdf" download>Download CV</a>
           </div>
         </div>
-        <div class="project-card">
-          <img
-            src="img/semesterProject.png"
-            alt="Semester Project screenshot"
-          />
-          <h3>Semester Project</h3>
-          <p>
-            This project let me create a website for a fictional science museum.
-            I am aspecially proud of the nightime page of the website.
-          </p>
-          <div class="btn-group">
-            <div class="btn semesterProjectLive">Live Demo</div>
-            <div class="btn semesterProjectRepo">Github Repo</div>
-          </div>
-        </div>
-        <div class="project-card">
-          <img
-            src="img/javaScriptProject.png"
-            alt="JavaScript project screenshot"
-          />
-          <h3>JavaScript1</h3>
-          <p>
-            This project let me use JavaScript to create a fictional video-store
-            website using API to fetch data. I learned a lot about JavaScript
-            and how to work with data.
-          </p>
-          <div class="btn-group">
-            <div class="btn javaScriptLive">Live Demo</div>
-            <div class="btn javaScriptRepo">Github Repo</div>
-          </div>
+        <div class="socials">
+          <i class="fa-brands fa-github github-icon"></i>
+          <i class="fa-brands fa-linkedin linkedin-icon"></i>
         </div>
       </div>
-    </section>
-    <section id="skills" class="skills">
-      <h2 class="section-title">Skills</h2>
-      <div class="skills-grid">
-        <div class="skills-box">
-          <h2 class="skills-title">HTML</h2>
-          <div class="skills-icons">
-            <img src="img/html.png" alt="" />
-            <p class="skills-details">
-              HTML is the reason I started coding. I was doing bootcamps online
-              before comitting to studying front-end development at Noroff. I
-              was amazed by what you could be able to create.
-            </p>
-          </div>
-        </div>
-        <div class="skills-box">
-          <h2 class="skills-title">CSS</h2>
-          <div class="skills-icons">
-            <img src="img/css.png" alt="" />
-            <p class="skills-details">
-              CSS is what makes the web beautiful. I enjoy creating visually
-              appealing and responsive designs that enhance user experience. I
-              am still suprised every time I find new CSS techniques.
-            </p>
-          </div>
-        </div>
-        <div class="skills-box">
-          <h2 class="skills-title">JavaScript</h2>
-          <div class="skills-icons">
-            <img src="img/js.png" alt="" />
-            <p class="skills-details">
-              JavaScript is a powerful language that brings interactivity to
-              websites. I enjoy solving problems and creating dynamic user
-              experiences with it.
-            </p>
-          </div>
-        </div>
-        <div class="skills-box">
-          <h2 class="skills-title">Figma</h2>
-          <div class="skills-icons">
-            <img src="img/figma.png" alt="" />
-            <p class="skills-details">
-              Figma is a fantastic tool for designing user interfaces and
-              creating prototypes. I use it to bring my design ideas to life
-              before implementing them in code.
-            </p>
-          </div>
+    </div>
+  </section>
+  <section id="projects" class="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+      <a class="project-card" href="project.html?id=rainydays">
+        <img src="img/thumbs/rainydays.webp" alt="Screenshot of the RainyDays website" width="800" height="514"
+          loading="lazy" />
+        <h3>RainyDays</h3>
+        <p>A website for the fictional company RainyDays, built from scratch using only HTML and CSS.</p>
+        <span class="btn">Read more</span>
+      </a>
+      <a class="project-card" href="project.html?id=semester-project">
+        <img src="img/thumbs/semester-project.webp" alt="Screenshot of the science museum website" width="800"
+          height="586" loading="lazy" />
+        <h3>Semester Project</h3>
+        <p>A website for a fictional science museum. I am especially proud of the night-time page.</p>
+        <span class="btn">Read more</span>
+      </a>
+      <a class="project-card" href="project.html?id=javascript1">
+        <img src="img/thumbs/javascript1.webp" alt="Screenshot of the video store website" width="800" height="509"
+          loading="lazy" />
+        <h3>JavaScript1</h3>
+        <p>A fictional video store website that uses JavaScript to fetch and display data from an API.</p>
+        <span class="btn">Read more</span>
+      </a>
+      <!-- Portfolio second year projects -->
+      <a class="project-card" href="project.html?id=css-frameworks">
+        <img src="img/Dishly.png" alt="Screenshot of the CSS Frameworks project" width="800" height="718"
+          loading="lazy" />
+        <h3>CSS Frameworks</h3>
+        <p>Exploring various CSS frameworks and how to use them effectively in web development.</p>
+        <span class="btn">Read more</span>
+      </a>
+      <a class="project-card" href="project.html?id=js-frameworks">
+        <img src="img/Nori.png" alt="Screenshot of the JS Frameworks project" width="800" height="755" loading="lazy" />
+        <h3>JS Frameworks</h3>
+        <p>Working with JavaScript frameworks to build dynamic web applications.</p>
+        <span class="btn">Read more</span>
+      </a>
+      <a class="project-card" href="project.html?id=semester-project-2">
+        <img src="img/NordBid.png" alt="Screenshot of Semester Project 2" width="800" height="326" loading="lazy" />
+        <h3>Semester Project 2</h3>
+        <p>A more complex website for a fictional client, where I took my front-end skills further.</p>
+        <span class="btn">Read more</span>
+      </a>
+    </div>
+  </section>
+  <section id="skills" class="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skills-box">
+        <h2 class="skills-title">HTML</h2>
+        <div class="skills-icons">
+          <img src="img/html.png" alt="" />
+          <p class="skills-details">
+            HTML is the reason I started coding. I was doing bootcamps online
+            before comitting to studying front-end development at Noroff. I
+            was amazed by what you could be able to create.
+          </p>
         </div>
       </div>
-    </section>
-    <section id="contact" class="contact">
-      <h2 class="section-title">Contact Me</h2>
-      <form action="">
-        <label for="name" class="form-title" aria-placeholder="Enter your name"
-          >Name:</label
-        >
-        <input type="text" id="name" name="name" /><br />
-        <label
-          for="email"
-          class="form-title"
-          aria-placeholder="Enter your email"
-          >Email:</label
-        >
-        <input type="email" id="email" name="email" /><br />
-        <label
-          for="message"
-          class="form-title"
-          aria-placeholder="Enter your message"
-          >Message:</label
-        ><br />
-        <textarea id="message" name="message" rows="4" cols="50"></textarea
-        ><br />
-        <div class="btn contact-btn">Send</div>
-      </form>
-    </section>
-    <footer>
-      <ul>
-        <li>
-          <a href="#about">About</a>
-        </li>
-        <li>
-          <a href="#projects">Projects</a>
-        </li>
-        <li>
-          <a href="#skills">Skills</a>
-        </li>
-        <li>
-          <a href="#contact">Contact</a>
-        </li>
-      </ul>
-      <p class="copyright">&copy; All Right Reserved | Lise Ervik</p>
-    </footer>
-  </body>
+      <div class="skills-box">
+        <h2 class="skills-title">CSS</h2>
+        <div class="skills-icons">
+          <img src="img/css.png" alt="" />
+          <p class="skills-details">
+            CSS is what makes the web beautiful. I enjoy creating visually
+            appealing and responsive designs that enhance user experience. I
+            am still suprised every time I find new CSS techniques.
+          </p>
+        </div>
+      </div>
+      <div class="skills-box">
+        <h2 class="skills-title">JavaScript</h2>
+        <div class="skills-icons">
+          <img src="img/js.png" alt="" />
+          <p class="skills-details">
+            JavaScript is a powerful language that brings interactivity to
+            websites. I enjoy solving problems and creating dynamic user
+            experiences with it.
+          </p>
+        </div>
+      </div>
+      <div class="skills-box">
+        <h2 class="skills-title">Figma</h2>
+        <div class="skills-icons">
+          <img src="img/figma.png" alt="" />
+          <p class="skills-details">
+            Figma is a fantastic tool for designing user interfaces and
+            creating prototypes. I use it to bring my design ideas to life
+            before implementing them in code.
+          </p>
+        </div>
+      </div>
+      <div class="skills-box">
+        <h2 class="skills-title">Typescript</h2>
+        <div class="skills-icons">
+          <img src="img/ts.webp" alt="" />
+          <p class="skills-details">
+            TypeScript is a powerful superset of JavaScript that adds static
+            typing to the language. I use it to write more robust and
+            maintainable code, catching errors early in the development
+            process.
+          </p>
+        </div>
+      </div>
+      <div class="skills-box">
+        <h2 class="skills-title">Tailwind CSS</h2>
+        <div class="skills-icons">
+          <img src="img/tailwind.png" alt="" />
+          <p class="skills-details">
+            Tailwind CSS is a utility-first CSS framework that allows me to
+            rapidly build custom designs without writing a lot of custom CSS.
+            I enjoy using it to create responsive and visually appealing
+            layouts efficiently.
+          </p>
+        </div>
+      </div>
+      <div class="skills-box">
+        <h2 class="skills-title">React</h2>
+        <div class="skills-icons">
+          <img src="img/react.png" alt="" />
+          <p class="skills-details">
+            React is a popular JavaScript library for building user interfaces.
+            I use it to create dynamic and interactive web applications,
+            leveraging its component-based architecture for efficient development.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form action="">
+      <label for="name" class="form-title" aria-placeholder="Enter your name">Name:</label>
+      <input type="text" id="name" name="name" /><br />
+      <label for="email" class="form-title" aria-placeholder="Enter your email">Email:</label>
+      <input type="email" id="email" name="email" /><br />
+      <label for="message" class="form-title" aria-placeholder="Enter your message">Message:</label><br />
+      <textarea id="message" name="message" rows="4" cols="50"></textarea><br />
+      <button type="submit" class="btn contact-btn">Send</button>
+    </form>
+  </section>
+  <footer>
+    <ul>
+      <li>
+        <a href="#about">About</a>
+      </li>
+      <li>
+        <a href="#projects">Projects</a>
+      </li>
+      <li>
+        <a href="#skills">Skills</a>
+      </li>
+      <li>
+        <a href="#contact">Contact</a>
+      </li>
+    </ul>
+    <p class="copyright">&copy; All Right Reserved | Lise Ervik Hedum</p>
+  </footer>
+</body>
+
 </html>

@@ -1,9 +1,8 @@
-@media (max-witdh: 1200px) {
+@media (max-width: 1200px) {
   header {
-    padding: 1 rem 2rem;
     gap: 2rem;
   }
-  .about .about-container {
+  .intro .about-container {
     gap: 3rem;
   }
   .skills-grid {
@@ -32,7 +31,7 @@
   header .logo {
     font-size: 1rem;
   }
-  header .vistit-btn {
+  header .btn {
     display: none;
   }
   .project-card img {
@@ -63,7 +62,7 @@
     display: flex;
     flex-direction: column;
     text-align: center;
-    background-color: var(--light-green);
+    background-color: var(--color-deep-aubergine);
     border-radius: 2rem;
     display: none;
   }
