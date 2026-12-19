@@ -1,4 +1,6 @@
 import toast from './toast.js';
+import './carousel.js';
+import './typing.js';
 const menuIcon = document.querySelector('#menu-icon');
 const navLinks = document.querySelector('.nav-links');
 const githubBtn = document.querySelector('button.github-icon');

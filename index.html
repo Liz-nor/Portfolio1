@@ -7,13 +7,13 @@
 
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="media.css" />
-  <link rel="shortcut icon" href="favicon_io (2)/favicon-32x32light.png" type="image/x-icon" />
+  <link rel="shortcut icon" href="favicon_io (2)/favicon-32x32.png" type="image/x-icon" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
-    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Lexend:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
@@ -30,7 +30,7 @@
 
 <body>
   <header class="header">
-    <a href="#" class="logo"><span>Lise Ervik</span></a>
+    <a href="#" class="logo"><span>Lise Ervik Hedum</span></a>
     <ul class="nav-links">
       <li>
         <a href="#projects">My projects</a>
@@ -42,7 +42,7 @@
         <a href="#contact">Contact</a>
       </li>
     </ul>
-    <img src="favicon_io (2)/favicon-16x16light.png" id="menu-icon" alt="Open menu" />
+    <img src="favicon_io (2)/favicon-16x16.png" id="menu-icon" alt="Open menu" />
     <button class="btn github-icon">Visit Github</button>
   </header>
   <section class="intro" id="about">
@@ -60,10 +60,16 @@
         <div class="text">
           <h3>Hello I`m</h3>
           <h1>Lise</h1>
-          <p>and I am currently studying front-end developer at Noroff.</p>
+          <p class="roles">
+            <!-- screen readers read this list once instead of the typing -->
+            <span class="sr-only">Front-End Developer, Registered Nurse, Creative Problem Solver, Health Tech
+              Enthusiast and Lifelong Learner</span>
+            <span class="typed" aria-hidden="true">Front-End Developer</span><span class="typed-cursor"
+              aria-hidden="true"></span>
+          </p>
         </div>
         <div class="about-text">
-          As a nurse I worked in complex and time-sensitive siuations where
+          As a nurse I worked in complex and time-sensitive situations where
           digital solutions are often needed to support good patient care.
           <br />
           I am passionate about creating user-friendly and accessible digital
@@ -136,86 +142,96 @@
   </section>
   <section id="skills" class="skills">
     <h2 class="section-title">Skills</h2>
-    <div class="skills-grid">
-      <div class="skills-box">
-        <h2 class="skills-title">HTML</h2>
-        <div class="skills-icons">
-          <img src="img/html.png" alt="" />
-          <p class="skills-details">
-            HTML is the reason I started coding. I was doing bootcamps online
-            before comitting to studying front-end development at Noroff. I
-            was amazed by what you could be able to create.
-          </p>
+    <div class="skills-slider">
+    <div class="skills-carousel">
+      <div class="skills-track">
+        <div class="skills-box">
+          <h2 class="skills-title">HTML</h2>
+          <div class="skills-icons">
+            <img src="img/html.png" alt="" />
+            <p class="skills-details">
+              HTML is the reason I started coding. I was doing bootcamps online
+              before comitting to studying front-end development at Noroff. I
+              was amazed by what you could be able to create.
+            </p>
+          </div>
+        </div>
+        <div class="skills-box">
+          <h2 class="skills-title">CSS</h2>
+          <div class="skills-icons">
+            <img src="img/css.png" alt="" />
+            <p class="skills-details">
+              CSS is what makes the web beautiful. I enjoy creating visually
+              appealing and responsive designs that enhance user experience. I
+              am still suprised every time I find new CSS techniques.
+            </p>
+          </div>
+        </div>
+        <div class="skills-box">
+          <h2 class="skills-title">JavaScript</h2>
+          <div class="skills-icons">
+            <img src="img/js.png" alt="" />
+            <p class="skills-details">
+              JavaScript is a powerful language that brings interactivity to
+              websites. I enjoy solving problems and creating dynamic user
+              experiences with it.
+            </p>
+          </div>
+        </div>
+        <div class="skills-box">
+          <h2 class="skills-title">Figma</h2>
+          <div class="skills-icons">
+            <img src="img/figma.png" alt="" />
+            <p class="skills-details">
+              Figma is a fantastic tool for designing user interfaces and
+              creating prototypes. I use it to bring my design ideas to life
+              before implementing them in code.
+            </p>
+          </div>
+        </div>
+        <div class="skills-box">
+          <h2 class="skills-title">Typescript</h2>
+          <div class="skills-icons">
+            <img src="img/ts.webp" alt="" />
+            <p class="skills-details">
+              TypeScript is a powerful superset of JavaScript that adds static
+              typing to the language. I use it to write more robust and
+              maintainable code, catching errors early in the development
+              process.
+            </p>
+          </div>
+        </div>
+        <div class="skills-box">
+          <h2 class="skills-title">Tailwind CSS</h2>
+          <div class="skills-icons">
+            <img src="img/tailwind.png" alt="" />
+            <p class="skills-details">
+              Tailwind CSS is a utility-first CSS framework that allows me to
+              rapidly build custom designs without writing a lot of custom CSS.
+              I enjoy using it to create responsive and visually appealing
+              layouts efficiently.
+            </p>
+          </div>
+        </div>
+        <div class="skills-box">
+          <h2 class="skills-title">React</h2>
+          <div class="skills-icons">
+            <img src="img/react.png" alt="" />
+            <p class="skills-details">
+              React is a popular JavaScript library for building user interfaces.
+              I use it to create dynamic and interactive web applications,
+              leveraging its component-based architecture for efficient development.
+            </p>
+          </div>
         </div>
       </div>
-      <div class="skills-box">
-        <h2 class="skills-title">CSS</h2>
-        <div class="skills-icons">
-          <img src="img/css.png" alt="" />
-          <p class="skills-details">
-            CSS is what makes the web beautiful. I enjoy creating visually
-            appealing and responsive designs that enhance user experience. I
-            am still suprised every time I find new CSS techniques.
-          </p>
-        </div>
-      </div>
-      <div class="skills-box">
-        <h2 class="skills-title">JavaScript</h2>
-        <div class="skills-icons">
-          <img src="img/js.png" alt="" />
-          <p class="skills-details">
-            JavaScript is a powerful language that brings interactivity to
-            websites. I enjoy solving problems and creating dynamic user
-            experiences with it.
-          </p>
-        </div>
-      </div>
-      <div class="skills-box">
-        <h2 class="skills-title">Figma</h2>
-        <div class="skills-icons">
-          <img src="img/figma.png" alt="" />
-          <p class="skills-details">
-            Figma is a fantastic tool for designing user interfaces and
-            creating prototypes. I use it to bring my design ideas to life
-            before implementing them in code.
-          </p>
-        </div>
-      </div>
-      <div class="skills-box">
-        <h2 class="skills-title">Typescript</h2>
-        <div class="skills-icons">
-          <img src="img/ts.webp" alt="" />
-          <p class="skills-details">
-            TypeScript is a powerful superset of JavaScript that adds static
-            typing to the language. I use it to write more robust and
-            maintainable code, catching errors early in the development
-            process.
-          </p>
-        </div>
-      </div>
-      <div class="skills-box">
-        <h2 class="skills-title">Tailwind CSS</h2>
-        <div class="skills-icons">
-          <img src="img/tailwind.png" alt="" />
-          <p class="skills-details">
-            Tailwind CSS is a utility-first CSS framework that allows me to
-            rapidly build custom designs without writing a lot of custom CSS.
-            I enjoy using it to create responsive and visually appealing
-            layouts efficiently.
-          </p>
-        </div>
-      </div>
-      <div class="skills-box">
-        <h2 class="skills-title">React</h2>
-        <div class="skills-icons">
-          <img src="img/react.png" alt="" />
-          <p class="skills-details">
-            React is a popular JavaScript library for building user interfaces.
-            I use it to create dynamic and interactive web applications,
-            leveraging its component-based architecture for efficient development.
-          </p>
-        </div>
-      </div>
+    </div>
+    <button class="btn prev-slide" aria-label="Previous skill">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button class="btn next-slide" aria-label="Next skill">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
     </div>
   </section>
   <section id="contact" class="contact">
